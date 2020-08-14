@@ -1,0 +1,3 @@
+Welcome to the Ignite wiki!
+This project is Work Under Progress [WIP] !
+You're all caught up for now! Check back later... 
